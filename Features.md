@@ -34,9 +34,36 @@ Features que envolvem criação, submissão e envio de formulários
 
 **Model**
 
+- Coordinator
+- Template
+- TemplateQuestion
+- Form
+- FormQuestion
+- SubjectClass
+
 **View**
 
+- /admins/envio
+
 **Controller**
+
+- /admins_controller#envio
+
+**Explicação**
+
+Para criar um form, você precisa se um coordenador e acessar a opção "Envio" na sidebar para você ser redirecionado para página "dispatch"
+
+Nessa página você pode selecionar um template de professor e/ou um template de aluno. Você pode enviar para ambos ou só para um.
+
+Em seguida você pode selecionar as turmas do seu departamento listadas como checklists, e selecionar para quais você quer enviar um form, conforme os templates selecionados.
+
+Por fim, você pode enviar ou cancelar a operação.
+
+Se tudo tiver ok, a controller faz uma copia dos dados de Template para Form, e copia os dados de TemplateQuestion para FormQuestion. Isso é feito para que edits e deletes de templates não influenciem os forms que já foram enviados.
+
+**TODO**
+
+- Melhorar a seleção de turmas (filtros, selecionar todos, selecionar com filtro, etc)
 
 ## student_submit_form
 
@@ -96,15 +123,15 @@ Features realacionadas ao CRUD de templates e questões
 
 **View**
 
-- /templates/edit.html.erb
-- /templates/index.html.erb
-- /template_questions/edit.html.erb
-- /template_questions/new.html.erb
+- /templates/edit
+- /templates/index
+- /template_questions/edit
+- /template_questions/new
 
 **Controller**
 
-- /templates_controller.rb
-- /templates_questions_controller.rb
+- /templates_controller
+- /templates_questions_controller
 
 **Explicação**
 
@@ -131,12 +158,12 @@ Na implementação atual, embora funcional, precisamos primeiro CRIAR um templat
 
 **View**
 
-- /templates/edit.html.erb
-- /templates/index.html.erb
+- /templates/edit
+- /templates/index
 
 **Controller**
 
-- /templates_controller.rb
+- /templates_controller
 
 **Explicação**
 
@@ -288,15 +315,15 @@ Features realacionadas ao CRUD de templates e questões
 
 **View**
 
-- /templates/edit.html.erb
-- /templates/index.html.erb
-- /template_questions/edit.html.erb
-- /template_questions/new.html.erb
+- /templates/edit
+- /templates/index
+- /template_questions/edit
+- /template_questions/new
 
 **Controller**
 
-- /templates_controller.rb
-- /templates_questions_controller.rb
+- /templates_controller
+- /templates_questions_controller
 
 **Explicação**
 
@@ -321,12 +348,12 @@ Na implementação atual, embora funcional, precisamos primeiro CRIAR um templat
 
 **View**
 
-- /templates/edit.html.erb
-- /templates/index.html.erb
+- /templates/edit
+- /templates/index
 
 **Controller**
 
-- /templates_controller.rb
+- /templates_controller
 
 **Explicação**
 
@@ -381,11 +408,11 @@ Lista todas
 
 **View**
 
-- /templates/index.html.erb
+- /templates/index
 
 **Controller**
 
-- /templates_controller.rb
+- /templates_controller
 
 **Explicação**
 
