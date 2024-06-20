@@ -4,27 +4,27 @@ Features que envolvem login, registro, redefinição de senha, proteção de rot
 
 ## login
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 ## password_reset
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 ## signup_user
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 # Forms
 
@@ -32,27 +32,27 @@ Features que envolvem criação, submissão e envio de formulários
 
 ## create_form
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 ## student_submit_form
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 ## teacher_submit_form
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 # IO
 
@@ -60,27 +60,27 @@ Features relacionadas à importação de dados para o sistema e à exportação 
 
 ## export_results
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 ## import_data
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 ## update_data
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 # Templates
 
@@ -88,19 +88,19 @@ Features realacionadas ao CRUD de templates e questões
 
 ## create_edit_template
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 ## delete_template
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 # Visualization
 
@@ -108,42 +108,42 @@ Features que descrevem as páginas do site com foco na visualização, e não ne
 
 ## classes_page
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 Lista todas
 
 ## departments_page
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 ## forms_page
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 ## results_page
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
 
 ## templaes_page
 
-### Model
+#### Model
 
-### View
+#### View
 
-### Controller
+#### Controller
