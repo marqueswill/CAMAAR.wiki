@@ -180,7 +180,7 @@ Lista todas
 
 **Controller**
 
-## templaes_page
+## templates_page
 
 **Model**
 
