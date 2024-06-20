@@ -4,17 +4,17 @@ Features que envolvem login, registro, redefinição de senha, proteção de rot
 
 #### login
 #### password_reset
-#### signup
+#### signup_user
 
 ## Forms
 Features que envolvem criação, submissão e envio de formulários
-#### create_students_form
-#### create_teachers_form
-#### submit_form
+#### create_form
+#### student_submit_form
+#### teacher_submit_form
 
 ## IO
 Features relacionadas à importação de dados para o sistema e à exportação de arquivos (xlms, gráficos, pdf, etc)
-#### export_result
+#### export_results
 #### import_data
 #### update_data
 
@@ -23,11 +23,12 @@ Features relacionadas à importação de dados para o sistema e à exportação 
 Features realacionadas ao CRUD de templates e questões
 #### create_edit_template
 #### delete_template
-#### departments
 
 ## Visualization
 Features que descrevem as páginas do site com foco na visualização, e não necessariamente nas funcionalidades das páginas
 #### classes_page
+#### departments_page
+
 #### forms_page
 #### results_page
 #### templaes_page
