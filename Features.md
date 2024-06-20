@@ -275,6 +275,25 @@ Seguindo o link do card, você é redirecionado para uma página que resume as r
 
 **Model**
 
+- Coordinator
+- Template
+  
 **View**
 
+- /templates/index
+
 **Controller**
+
+- /templates_controller
+
+**Explicação**
+
+Lista todos templates criado por um coordenador como cards.
+
+Cada card possui um link para uma página de edição de template, um botão de delete e um botão de editar (redundante)
+
+**TODO**
+
+- Filtros
+- Diferenciar templates draft de finalizado
+- Diferenciar template aluno e professor 
