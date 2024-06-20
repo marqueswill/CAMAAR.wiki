@@ -188,39 +188,88 @@ Deletar um template também deleta as questões relacionadas a ele, mas mantém 
 
 Features que descrevem as páginas do site com foco na visualização, e não necessariamente nas funcionalidades das páginas
 
-## classes_page
+## classes_page // departments_page
 
 **Model**
 
-**View**
-
-**Controller**
-
-Lista todas
-
-## departments_page
-
-**Model**
+- Coordinator
+- Department
+- SubjectClass
 
 **View**
 
+- subject_classes/index
+
 **Controller**
+
+- subject_classes_controller
+
+**Explicação**
+
+Lista as turmas do departamento do coordenador logado em uma tabela.
+
+**TODO**
+
+- Filtros
 
 ## forms_page
 
 **Model**
 
+- Student/Teacher
+- Form
+- FormQuestion
+- StudentAnswer/TeacherAnswer
+- Enrollment
+- SubjectClass
+
 **View**
 
+- /forms/index
+
 **Controller**
+
+- forms_controller
+
+**Explicação**
+
+Essa página mostra os formulários respondidos ou não respondidos de um aluno/professor em cards.
+Para o aluno, os forms são encontrados a partir da model intermediária Enrollment que associa um aluno a uma turma.
+
+Assim, localizamos os forms a partir do id da turma e da role (docente ou discente) do form. Finalmente separamos os forms em respondidos ou pendentes verificando se existem respostas associadas a ele e ao aluno/professor em questão.
 
 ## results_page
 
 **Model**
 
+- Coordinator
+- Form
+- FormQuestion
+- StudentAnswer/TeacherAnswer
+
 **View**
 
+- /admins/results
+
 **Controller**
+
+- /admins_controller#results
+
+**Explicação**
+
+Essa página lista todos os forms criados por um coordenador em vários cards.
+
+Cada card possui um link para uma página de resumo de respostas, um botão para exportar gráfico e um botão para baixar as respostas em csv
+
+Seguindo o link do card, você é redirecionado para uma página que resume as respostas de múltipla escolha em gráficos de pizza e lista as respostas textuais
+
+**TODO**
+
+- Filtros no index
+- Diferenciar form respondido de não respondido no index
+- Diferenciar form aluno e professor no index
+- Melhorar o opção de exportar gráfico no card
+- Colocar opção para exportar a página de resumo de respostas como pdf
 
 ## templates_page
 
