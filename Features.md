@@ -102,25 +102,83 @@ Features relacionadas à importação de dados para o sistema e à exportação 
 
 **Model**
 
+- Form
+- FormQuestions
+- StudentAnswer/TeacherAnswer
+
 **View**
 
+- /admins/results
+
 **Controller**
+
+- /admins_controller#results
+
+**Explicação**
+
+Para exportar os resultados, você só precisa clicar em um dos botões presentes nos vários cards de formulários na página.
+
+O botão de gráfico exporta um arquivo png com a porcentagem de alunos/professores da turma que já responderam o form.
+
+O botão de download exporta um arquivo csv que lista o título e todas as respostas para cada uma das questões do form enviado. Não é possível saber quem deu cada uma das respostas.
+
+**TODO**
+
+- Melhorar o export de gráfico
 
 ## import_data
 
 **Model**
 
+- Coordinator
+- Student
+- Teacher
+- Enrollment
+- SubjectClass
+
 **View**
+
+- /admins/import
 
 **Controller**
 
-## update_data
+- /admins_controller#import
+
+**Explicação**
+
+O coordenador pode selecionar entre 3 opções para import de arquivos: turmas, membros e departamentos
+
+O import de turmas registra todas turmas no arquivo
+O import de membros registra os alunos e professores, associando eles à turma de referência.
+O import de departamentos cria os dados dos departamentos passados
+
+**TODO**
+
+- Melhorar a checagem do formato da estrutura dos jsons passados
 
 **Model**
 
+- Coordinator
+- Student
+- Teacher
+- Enrollment
+- SubjectClass
+
 **View**
 
+- /admins/import
+
 **Controller**
+
+- /admins_controller#import
+
+**Explicação**
+
+O coordenador pode selecionar entre 3 opções para import de arquivos: turmas, membros e departamentos
+
+Caso um turma já exista, ele atualiza somente nome e horário (outros dados são considerados chaves)
+O import de membros atualiza a referência de professor a uma turma (caso tenha mudado), adiciona novos alunos a turma existente e exclui a associação de alunos que não estão mais presentes na lista de membros do json
+O import de departamentos cria ou atualiza os dados dos departamentos passados
 
 # Templates
 
@@ -277,7 +335,7 @@ Seguindo o link do card, você é redirecionado para uma página que resume as r
 
 - Coordinator
 - Template
-  
+
 **View**
 
 - /templates/index
@@ -296,4 +354,4 @@ Cada card possui um link para uma página de edição de template, um botão de 
 
 - Filtros
 - Diferenciar templates draft de finalizado
-- Diferenciar template aluno e professor 
+- Diferenciar template aluno e professor
