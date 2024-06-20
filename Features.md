@@ -149,7 +149,7 @@ O botão de download exporta um arquivo csv que lista o título e todas as respo
 O coordenador pode selecionar entre 3 opções para import de arquivos: turmas, membros e departamentos
 
 O import de turmas registra todas turmas no arquivo
-O import de membros registra os alunos e professores, associando eles à turma de referência.
+O import de membros registra os alunos e professores, associando eles à turma de referência. Além disso, caso o usuário associado ao email passado não exista, ele envia um link para cadastro.
 O import de departamentos cria os dados dos departamentos passados
 
 **TODO**
