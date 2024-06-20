@@ -123,9 +123,11 @@ Na implementação atual, embora funcional, precisamos primeiro CRIAR um templat
 
 **Model**
 
-Coordinator
-Template
-TemplateQuestion
+- Coordinator
+
+- Template
+
+- TemplateQuestion
 
 **View**
 
