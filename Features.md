@@ -316,9 +316,7 @@ Na implementação atual, embora funcional, precisamos primeiro CRIAR um templat
 **Model**
 
 - Coordinator
-
 - Template
-
 - TemplateQuestion
 
 **View**
@@ -379,7 +377,6 @@ Lista todas
 **Model**
 
 - Coordinator
-
 - Template
 
 **View**
