@@ -2,10 +2,12 @@
 ## login
 
 **Model**
+
 User
 Admin
 
 **View**
+
 - /admins/sessions/new.html.erb
 - /users/sessions/new.html.erb
 
@@ -26,14 +28,19 @@ Um administrador (coordenador) cadastrado pode se logar ao sistema por meio do f
 ## password_reset
 
 **Model**
+
 User
 Admin
+
 **View**
+
 - /admins/passwords/new.html.erb
 - /admins/passwords/edit.html.erb
 - /users/passwords/new.html.erb
 - /users/passwords/edit.html.erb
+
 **Controller**
+
 - /users/passwords_controller.rb
 - /admins/passwords_controller.rb
 
@@ -48,12 +55,17 @@ Um administrador (coordenador) cadastrado pode trocar de senha por meio do forne
 ## signup_user
 
 **Model**
+
 User
 Admin
+
 **View**
+
 - /admins/registrations/new.html.erb
 - /users/registrations/new.html.erb
+
 **Controller**
+
 - /users/registrations_controller.rb
 - /admins/registrations_controller.rb
 
