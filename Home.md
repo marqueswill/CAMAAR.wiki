@@ -36,25 +36,25 @@ Para essa sprint, foram criadas issues baseadas nas features do cucumber criadas
 3. Complexidade e tamanho
 
 - Willyan Marques:
-  - renderização dinâmica de templates
-  - frontend, backend e modelo entidade relacionamento
-  - gráfico com kickchart e exportação em csv
-  - testes em cucumber e correção e revisão de código
-  - pair programming com os demais membros.
+  - renderização dinâmica de templates (21 story points)
+  - frontend, backend e modelo entidade relacionamento (21 story points)
+  - gráfico com kickchart e exportação em csv (21 story points)
+  - testes em cucumber e correção e revisão de código (13 story points)
+  - pair programming com os demais membros. (5 story points)
 - João Pedro Gomes:
-  - autenticação com o Devise,
-  - frontend e bootstrap
-  - gestão de configuração de css, javascript e bibliotecas externas em ambiente rails,
-  - testes em rspec e cucumber
-  - correção e revisão de código;
-  - pair programming com os demais membros.
+  - autenticação com o Devise (21 story points)
+  - frontend e bootstrap (13 story points)
+  - gestão de configuração de css, javascript e bibliotecas externas em ambiente rails (13 story points)
+  - testes em rspec e cucumber (21 story points)
+  - correção e revisão de código (13 story points)
+  - pair programming com os demais membros (5 story points)
 - Marcos Paulo:
-  - MVC das páginas de envio e import, bem como seus respectivos testes;
-  - pair programming com os demais membros.
+  - MVC das páginas de envio e import, bem como seus respectivos testes (21 story points)
+  - pair programming com os demais membros (5 story points)
 - Arthur Delpino:
-  - MVC das páginas de turmas-user e de formulários-user a serem respondidos, bem como seus respectivos testes;
-  - pair programming com os demais membros.
+  - MVC das páginas de turmas-user e de formulários-user a serem respondidos, bem como seus respectivos testes (21 story points)
+  - pair programming com os demais membros (5 story points)
 - Caio Yuri:
-  - MVC das páginas de resultados-admin
-  - pair programming com os demais membros.
+  - MVC das páginas de resultados-admin (21 story points)
+  - pair programming com os demais membros (5 story pints)
 
